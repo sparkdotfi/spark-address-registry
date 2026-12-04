@@ -54,6 +54,7 @@ library XLayer {
 
     address internal constant SPARK_VAULT_V2_IMPL   = 0xdCe929A335C75a1676EF5957A4D7a3b928C48820;  // spark-vaults-v2/SparkVault.sol@0a686ba (v1.0.1)
     address internal constant SPARK_VAULT_V2_SPUSDC = 0xf90E63079D97a0A1f479b2b168457F420CAFf6ba;  // openzeppelin-contracts/ERC1967Proxy.sol@c64a1edb (v5.4.0)
+    address internal constant SPARK_VAULT_V2_SPUSDG = 0x79fa5824C20a769639d5F80A0B16ad29fF226Dfc;  // openzeppelin-contracts/ERC1967Proxy.sol@c64a1edb (v5.4.0)
     address internal constant SPARK_VAULT_V2_SPUSDT = 0xc358c90D32375721Cb3924320Fdc2F8B694347Ca;  // openzeppelin-contracts/ERC1967Proxy.sol@c64a1edb (v5.4.0)
 
     /******************************************************************************************************************/
@@ -65,6 +66,15 @@ library XLayer {
     address internal constant SPUSDC_PAU_ALM_PROXY          = 0xe6D5d041Fc5e7fDD0A53C13e78a1cc7e4ffCb667;  // diamond-pau/ALMProxy.sol@cbf71b2 (v1.14.0)
     address internal constant SPUSDC_PAU_CONTROLLER         = 0x8d19d306cA6075f74B26B150383379aedB0250f6;  // diamond-pau/Controller.sol@cbf71b2 (v1.14.0)
     address internal constant SPUSDC_PAU_RATE_LIMITS        = 0xBC3Ea763532aA0dec71449414b85ca66c6dD63e2;  // diamond-pau/RateLimits.sol@cbf71b2 (v1.14.0)
+
+    /******************************************************************************************************************/
+    /*** Spark SPUSDG Segregated PAU addresses                                                                      ***/
+    /******************************************************************************************************************/
+
+    address internal constant SPUSDG_PAU_ACCESS_CONTROLS = 0xd568f50D2bd433dfEDf5A430B1b2F6077600eD53;  // diamond-pau/AccessControls.sol@b0b7efd (v1.16.0)
+    address internal constant SPUSDG_PAU_ALM_PROXY       = 0x9531B24c0029ec1C87579e24c7f622028614AbFC;  // diamond-pau/ALMProxy.sol@b0b7efd (v1.16.0)
+    address internal constant SPUSDG_PAU_CONTROLLER      = 0xA72BD04B19c5Ea96a1A6ee9A8b1680604DcD251b;  // diamond-pau/Controller.sol@b0b7efd (v1.16.0)
+    address internal constant SPUSDG_PAU_RATE_LIMITS     = 0x694504EBcabc62dDa57Ed0feC83a6195C55d94EC;  // diamond-pau/RateLimits.sol@b0b7efd (v1.16.0)
 
     /******************************************************************************************************************/
     /*** Spark Intents addresses                                                                                    ***/
