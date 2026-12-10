@@ -241,7 +241,8 @@ library Ethereum {
     address internal constant SOTER_REVOKER_MULTISIG = 0x747BF29B189e2a070a921Af7Cf65681E3d5F5967;
 
     // Morpho Multisigs
-    address internal constant SOTER_MORPHO_SENTINEL_MULTISIG = 0xf5748bBeFa17505b2F7222B23ae11584932C908B;
+    address internal constant SOTER_MORPHO_SENTINEL_MULTISIG   = 0xf5748bBeFa17505b2F7222B23ae11584932C908B;
+    address internal constant SOTER_MORPHO_SENTINEL_MULTISIG_2 = 0xb5bFd4883256089Dc58D962b80ab7068e71E7c80;
 
     /******************************************************************************************************************/
     /*** Token addresses                                                                                            ***/
