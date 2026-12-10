@@ -87,10 +87,9 @@ library Base {
     /******************************************************************************************************************/
 
     // Operational Multisigs
-    address internal constant ALM_RELAYER_MULTISIG     = 0x8a25A24EDE9482C4Fc0738F99611BE58F1c839AB;
-    address internal constant MORPHO_CURATOR_MULTISIG  = 0x0f963A8A8c01042B69054e787E5763ABbB0646A3;
-    address internal constant MORPHO_GUARDIAN_MULTISIG = 0xf5748bBeFa17505b2F7222B23ae11584932C908B;
-    address internal constant SPARK_REWARDS_MULTISIG   = 0xF649956f43825d4d7295a50EDdBe1EDC814A3a83;
+    address internal constant ALM_RELAYER_MULTISIG    = 0x8a25A24EDE9482C4Fc0738F99611BE58F1c839AB;
+    address internal constant MORPHO_CURATOR_MULTISIG = 0x0f963A8A8c01042B69054e787E5763ABbB0646A3;
+    address internal constant SPARK_REWARDS_MULTISIG  = 0xF649956f43825d4d7295a50EDdBe1EDC814A3a83;
 
     // Administered Agents Multisigs
     address internal constant SPARK_LOW_THRESHOLD_MULTISIG    = 0xeC7edCD85460018BA71823076343Cd8D1721972b;
@@ -122,6 +121,9 @@ library Base {
     // Administered Agents Multisigs
     address internal constant SOTER_GRANTOR_MULTISIG = 0x97EC6398e5dD047BA3223cFC017bFC6436Ac3Fe7;
     address internal constant SOTER_REVOKER_MULTISIG = 0x747BF29B189e2a070a921Af7Cf65681E3d5F5967;
+
+    // Morpho Multisigs
+    address internal constant SOTER_MORPHO_SENTINEL_MULTISIG = 0xf5748bBeFa17505b2F7222B23ae11584932C908B;
 
     /******************************************************************************************************************/
     /*** Token addresses                                                                                            ***/
