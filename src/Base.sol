@@ -20,20 +20,6 @@ library Base {
     address internal constant SPARK_RECEIVER = 0xfda082e00EF89185d9DB7E5DcD8c5505070F5A3B;  // xchain-helpers/OptimismReceiver.sol@07e27b6 (v1.0.0)
 
     /******************************************************************************************************************/
-    /*** Spark PAU Core addresses                                                                                   ***/
-    /******************************************************************************************************************/
-
-    address internal constant SPARK_BEACON                     = 0x7ac96180C4d6b2A328D3a19ac059D0E7Fc3C6d41;  // diamond-pau/Beacon.sol@cbf71b2 (v1.14.0)
-    address internal constant SPARK_PAU_FACTORY                = 0x011A115b5498B85b3d12245A3a7296F77325B5C3;  // diamond-pau/PAUFactory.sol@cbf71b2 (v1.14.0)
-    address internal constant SPARK_ADMINISTERED_AGENT_FACTORY = 0xD711DbfD937a45e2C89CA0D4781cfa5BAb32e752;  // pau-administered-agent/AdministeredAgentFactory.sol@bfaaf70 (v1.0.0)
-
-    /******************************************************************************************************************/
-    /*** Spark PAU Facets addresses                                                                                 ***/
-    /******************************************************************************************************************/
-
-    address internal constant CCTP_FACET = 0xb22d50c393c6E1D13E3e05B172448dD8BF8DdC32;  // diamond-pau/CCTPFacet.sol@cbf71b2 (v1.14.0)
-
-    /******************************************************************************************************************/
     /*** Spark Liquidity Layer addresses                                                                            ***/
     /******************************************************************************************************************/
 
@@ -79,7 +65,7 @@ library Base {
     address internal constant PAU_ACCESS_CONTROLS    = 0xE593c8c6a31d88cab100244Afd352efb127f9a16;  // diamond-pau/AccessControls.sol@cbf71b2 (v1.14.0)
     address internal constant PAU_ADMINISTERED_AGENT = 0x70E46bAf2E3F27a119757D7b796c641C8bc087cE;  // pau-administered-agent/AdministeredAgent.sol@bfaaf70 (v1.0.0)
     address internal constant PAU_CONTROLLER         = 0xd864bF1Ea2f78Dc2013E3FC7e4C474383BE9d456;  // diamond-pau/Controller.sol@cbf71b2 (v1.14.0)
-    address internal constant PAU_RATELIMITS         = 0x5E311e8BCe95F4e8d4920E70985ED4aC122a838A;  // diamond-pau/RateLimits.sol@cbf71b2 (v1.14.0)
+    address internal constant PAU_RATE_LIMITS        = 0x5E311e8BCe95F4e8d4920E70985ED4aC122a838A;  // diamond-pau/RateLimits.sol@cbf71b2 (v1.14.0)
 
     /*******************************************************************************************************************
 
@@ -100,15 +86,19 @@ library Base {
     /*** Multisig addresses                                                                                         ***/
     /******************************************************************************************************************/
 
-    address internal constant ALM_BACKSTOP_RELAYER_MULTISIG = 0x8Cc0Cb0cfB6B7e548cfd395B833c05C346534795;
-    address internal constant ALM_FREEZER_MULTISIG          = 0x90D8c80C028B4C09C0d8dcAab9bbB057F0513431;
-    address internal constant ALM_RELAYER_MULTISIG          = 0x8a25A24EDE9482C4Fc0738F99611BE58F1c839AB;
-    address internal constant PAU_GRANTOR_MULTISIG          = 0x4B61A0E48dd1e300f64090C60F414c1aC6CbC514;
-
-    address internal constant SPARK_REWARDS_MULTISIG = 0xF649956f43825d4d7295a50EDdBe1EDC814A3a83;
-
+    // Operational Multisigs
+    address internal constant ALM_RELAYER_MULTISIG     = 0x8a25A24EDE9482C4Fc0738F99611BE58F1c839AB;
     address internal constant MORPHO_CURATOR_MULTISIG  = 0x0f963A8A8c01042B69054e787E5763ABbB0646A3;
     address internal constant MORPHO_GUARDIAN_MULTISIG = 0xf5748bBeFa17505b2F7222B23ae11584932C908B;
+    address internal constant SPARK_REWARDS_MULTISIG   = 0xF649956f43825d4d7295a50EDdBe1EDC814A3a83;
+
+    // Administered Agents Multisigs
+    address internal constant SPARK_LOW_THRESHOLD_MULTISIG    = 0xeC7edCD85460018BA71823076343Cd8D1721972b;
+    address internal constant SPARK_MEDIUM_THRESHOLD_MULTISIG = 0x71c738C6838A5491d9b9226eCBc2E74794855153;
+
+    // Emergency Multisigs
+    address internal constant ALM_BACKSTOP_RELAYER_MULTISIG = 0x8Cc0Cb0cfB6B7e548cfd395B833c05C346534795;
+    address internal constant ALM_FREEZER_MULTISIG          = 0x90D8c80C028B4C09C0d8dcAab9bbB057F0513431;
 
     /******************************************************************************************************************/
     /*** Morpho Vault addresses                                                                                     ***/
@@ -124,6 +114,14 @@ library Base {
     ██╔══╝   ██╔██╗    ██║   ██╔══╝  ██╔══██╗██║╚██╗██║██╔══██║██║
     ███████╗██╔╝ ██╗   ██║   ███████╗██║  ██║██║ ╚████║██║  ██║███████╗
     ╚══════╝╚═╝  ╚═╝   ╚═╝   ╚══════╝╚═╝  ╚═╝╚═╝  ╚═══╝╚═╝  ╚═╝╚══════╝
+
+    /******************************************************************************************************************/
+    /*** Multisigs                                                                                                  ***/
+    /******************************************************************************************************************/
+
+    // Administered Agents Multisigs
+    address internal constant SOTER_GRANTOR_MULTISIG = 0x97EC6398e5dD047BA3223cFC017bFC6436Ac3Fe7;
+    address internal constant SOTER_REVOKER_MULTISIG = 0x747BF29B189e2a070a921Af7Cf65681E3d5F5967;
 
     /******************************************************************************************************************/
     /*** Token addresses                                                                                            ***/

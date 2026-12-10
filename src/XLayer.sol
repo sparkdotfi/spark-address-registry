@@ -24,9 +24,14 @@ library XLayer {
     /******************************************************************************************************************/
 
     address internal constant SPARK_BEACON                     = 0x5612697F3F8c393A860ac0C9cf5b315c248cB0a0;  // diamond-pau/Beacon.sol@cbf71b2 (v1.14.0)
-    address internal constant SPARK_PAU_FACTORY                = 0x0B33b8974eDe2985ac9E41931314337C01543fFE;  // diamond-pau/PAUFactory.sol@cbf71b2 (v1.14.0)
-    address internal constant SPARK_ADMINISTERED_AGENT_FACTORY = 0x039bC8CAe7A5b2B981E5ED98B840C76c7FBacDAc;  // pau-administered-agent/AdministeredAgentFactory.sol@bfaaf70 (v1.0.0)
-    address internal constant SPARK_DEFAULT_PAU_ASSEMBLER      = 0xaCae58f96C959A792FaeaEc72CA870c2E36B3C80;  // pau-assemblers/DefaultPAUAssembler.sol@d7d6f08 (v1.0.0)
+    address internal constant SPARK_PAU_FACTORY                = 0x112E1284E89E4cA678Bdb13Bc22e33eaB45e194c;  // diamond-pau/PAUFactory.sol@b0b7efd (v1.16.0)
+    address internal constant SPARK_ADMINISTERED_AGENT_FACTORY = 0x076A35b18C1BD7191c73681Bd3E3F0Ed014C47b4;  // pau-administered-agent/AdministeredAgentFactory.sol@6d09622 (v1.1.0)
+
+    /******************************************************************************************************************/
+    /*** Spark Administered Agent addresses                                                                         ***/
+    /******************************************************************************************************************/
+
+    address internal constant SPARK_ADMINISTERED_AGENT = 0x79b4055Eda153f739B5EA63C9B647c1a095059f5;  // pau-administered-agent/AdministeredAgent.sol@bfaaf70 (v1.0.0)
 
     /******************************************************************************************************************/
     /*** Spark PAU Facets addresses                                                                                 ***/
@@ -55,17 +60,26 @@ library XLayer {
 
     address internal constant SPARK_VAULT_V2_IMPL   = 0xdCe929A335C75a1676EF5957A4D7a3b928C48820;  // spark-vaults-v2/SparkVault.sol@0a686ba (v1.0.1)
     address internal constant SPARK_VAULT_V2_SPUSDC = 0xf90E63079D97a0A1f479b2b168457F420CAFf6ba;  // openzeppelin-contracts/ERC1967Proxy.sol@c64a1edb (v5.4.0)
+    address internal constant SPARK_VAULT_V2_SPUSDG = 0x79fa5824C20a769639d5F80A0B16ad29fF226Dfc;  // openzeppelin-contracts/ERC1967Proxy.sol@c64a1edb (v5.4.0)
     address internal constant SPARK_VAULT_V2_SPUSDT = 0xc358c90D32375721Cb3924320Fdc2F8B694347Ca;  // openzeppelin-contracts/ERC1967Proxy.sol@c64a1edb (v5.4.0)
 
     /******************************************************************************************************************/
-    /*** Spark SPUSDC Seggregated PAU addresses                                                                     ***/
+    /*** Spark SPUSDC Segregated PAU addresses                                                                      ***/
     /******************************************************************************************************************/
 
-    address internal constant SPUSDC_PAU_ACCESS_CONTROLS    = 0x30271Ae5d90B34f0f8BAA840AaE63a7DBF347e84;  // diamond-pau/AccessControls.sol@cbf71b2 (v1.14.0)
-    address internal constant SPUSDC_PAU_ADMINISTERED_AGENT = 0x79b4055Eda153f739B5EA63C9B647c1a095059f5;  // pau-administered-agent/AdministeredAgent.sol@bfaaf70 (v1.0.0)
-    address internal constant SPUSDC_PAU_ALM_PROXY          = 0xe6D5d041Fc5e7fDD0A53C13e78a1cc7e4ffCb667;  // diamond-pau/ALMProxy.sol@cbf71b2 (v1.14.0)
-    address internal constant SPUSDC_PAU_CONTROLLER         = 0x8d19d306cA6075f74B26B150383379aedB0250f6;  // diamond-pau/Controller.sol@cbf71b2 (v1.14.0)
-    address internal constant SPUSDC_PAU_RATELIMITS         = 0xBC3Ea763532aA0dec71449414b85ca66c6dD63e2;  // diamond-pau/RateLimits.sol@cbf71b2 (v1.14.0)
+    address internal constant SPUSDC_PAU_ACCESS_CONTROLS = 0x30271Ae5d90B34f0f8BAA840AaE63a7DBF347e84;  // diamond-pau/AccessControls.sol@cbf71b2 (v1.14.0)
+    address internal constant SPUSDC_PAU_ALM_PROXY       = 0xe6D5d041Fc5e7fDD0A53C13e78a1cc7e4ffCb667;  // diamond-pau/ALMProxy.sol@cbf71b2 (v1.14.0)
+    address internal constant SPUSDC_PAU_CONTROLLER      = 0x8d19d306cA6075f74B26B150383379aedB0250f6;  // diamond-pau/Controller.sol@cbf71b2 (v1.14.0)
+    address internal constant SPUSDC_PAU_RATE_LIMITS     = 0xBC3Ea763532aA0dec71449414b85ca66c6dD63e2;  // diamond-pau/RateLimits.sol@cbf71b2 (v1.14.0)
+
+    /******************************************************************************************************************/
+    /*** Spark SPUSDG Segregated PAU addresses                                                                      ***/
+    /******************************************************************************************************************/
+
+    address internal constant SPUSDG_PAU_ACCESS_CONTROLS = 0xd568f50D2bd433dfEDf5A430B1b2F6077600eD53;  // diamond-pau/AccessControls.sol@b0b7efd (v1.16.0)
+    address internal constant SPUSDG_PAU_ALM_PROXY       = 0x9531B24c0029ec1C87579e24c7f622028614AbFC;  // diamond-pau/ALMProxy.sol@b0b7efd (v1.16.0)
+    address internal constant SPUSDG_PAU_CONTROLLER      = 0xA72BD04B19c5Ea96a1A6ee9A8b1680604DcD251b;  // diamond-pau/Controller.sol@b0b7efd (v1.16.0)
+    address internal constant SPUSDG_PAU_RATE_LIMITS     = 0x694504EBcabc62dDa57Ed0feC83a6195C55d94EC;  // diamond-pau/RateLimits.sol@b0b7efd (v1.16.0)
 
     /******************************************************************************************************************/
     /*** Spark Intents addresses                                                                                    ***/
@@ -83,6 +97,12 @@ library XLayer {
     ╚══════╝╚═╝     ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝    ╚═╝     ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝╚═╝  ╚═╝ ╚═════╝ ╚══════╝╚═════╝
 
     /******************************************************************************************************************/
+    /*** Wallet addresses                                                                                           ***/
+    /******************************************************************************************************************/
+
+    address internal constant PLANNER_WALLET = 0x062cE42caE04c51D04E77e3D64cc8953a2296FfE;
+
+    /******************************************************************************************************************/
     /*** Multisig addresses                                                                                         ***/
     /******************************************************************************************************************/
 
@@ -91,6 +111,10 @@ library XLayer {
     address internal constant MORPHO_CURATOR_MULTISIG  = 0x0f963A8A8c01042B69054e787E5763ABbB0646A3;
     address internal constant MORPHO_SENTINEL_MULTISIG = 0x50c770E6dC6CfdEE33509273FA9a215bfAffF9B2;
     address internal constant PAU_GRANTOR_MULTISIG     = 0x4B61A0E48dd1e300f64090C60F414c1aC6CbC514;
+
+    // Administered Agents Multisigs
+    address internal constant SPARK_LOW_THRESHOLD_MULTISIG    = 0xeC7edCD85460018BA71823076343Cd8D1721972b;
+    address internal constant SPARK_MEDIUM_THRESHOLD_MULTISIG = 0x71c738C6838A5491d9b9226eCBc2E74794855153;
 
     // Emergency Multisigs
     address internal constant ALM_BACKSTOP_RELAYER_MULTISIG = 0x9330edE0Fc6E3E0D47Ebf3C145efd569796aC7F5;
@@ -113,12 +137,22 @@ library XLayer {
     ╚══════╝╚═╝  ╚═╝   ╚═╝   ╚══════╝╚═╝  ╚═╝╚═╝  ╚═══╝╚═╝  ╚═╝╚══════╝
 
     /******************************************************************************************************************/
+    /*** Multisigs                                                                                                  ***/
+    /******************************************************************************************************************/
+
+    // Administered Agents Multisigs
+    address internal constant SOTER_GRANTOR_MULTISIG = 0x97EC6398e5dD047BA3223cFC017bFC6436Ac3Fe7;
+    address internal constant SOTER_REVOKER_MULTISIG = 0x747BF29B189e2a070a921Af7Cf65681E3d5F5967;
+
+    /******************************************************************************************************************/
     /*** Token addresses                                                                                            ***/
     /******************************************************************************************************************/
 
-    address internal constant USDC  = 0xB6CEceAB302E2E4948951eE7843FC24E92933061;
-    address internal constant USDT0 = 0x779Ded0c9e1022225f8E0630b35a9b54bE713736;
-    address internal constant XBTC  = 0xb7C00000bcDEeF966b20B3D884B98E64d2b06b4f;
+    address internal constant USDC      = 0xB6CEceAB302E2E4948951eE7843FC24E92933061;
+    address internal constant USDG      = 0x4ae46a509F6b1D9056937BA4500cb143933D2dc8;
+    address internal constant USDT0     = 0x779Ded0c9e1022225f8E0630b35a9b54bE713736;
+    address internal constant USDT0_OFT = 0x94BCCa6bdfd6A61817Ab0E960bFedE4984505554;
+    address internal constant XBTC      = 0xb7C00000bcDEeF966b20B3D884B98E64d2b06b4f;
 
     /******************************************************************************************************************/
     /*** Morpho addresses                                                                                           ***/
