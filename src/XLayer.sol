@@ -46,13 +46,13 @@ library XLayer {
     address internal constant UNISWAP_V4_FACET     = 0x5d694339037c551D71825bf9B812D4350972369e;  // diamond-pau/UniswapV4Facet.sol@cbf71b2 (v1.14.0)
 
     /******************************************************************************************************************/
-    /*** Spark Liquidity Layer addresses                                                                            ***/
+    /*** SPUSDT Spark Liquidity Layer addresses                                                                     ***/
     /******************************************************************************************************************/
 
-    address internal constant ALM_CONTROLLER      = 0xf9187C99Ee842beABE8e2e346d958315BFc9331f;  // spark-alm-controller/ForeignController.sol@984ec54 (v1.10.0)
-    address internal constant ALM_PROXY           = 0x83A914C361bB729EB6BEBC8C7bA993667A0E6Df8;  // spark-alm-controller/ALMProxy.sol@984ec54 (v1.10.0)
-    address internal constant ALM_PROXY_FREEZABLE = 0x9449ed367C60ea757544fd990B57e1C2D0Ec3A94;  // diamond-pau/ALMProxyFreezable.sol@a84fe96 (v1.12.0)
-    address internal constant ALM_RATE_LIMITS     = 0x7F7E2286983994c4403Cf2B86758cE0e7bA666a8;  // spark-alm-controller/RateLimits.sol@984ec54 (v1.10.0)
+    address internal constant SPUSDT_ALM_CONTROLLER      = 0xf9187C99Ee842beABE8e2e346d958315BFc9331f;  // spark-alm-controller/ForeignController.sol@984ec54 (v1.10.0)
+    address internal constant SPUSDT_ALM_PROXY           = 0x83A914C361bB729EB6BEBC8C7bA993667A0E6Df8;  // spark-alm-controller/ALMProxy.sol@984ec54 (v1.10.0)
+    address internal constant SPUSDT_ALM_PROXY_FREEZABLE = 0x9449ed367C60ea757544fd990B57e1C2D0Ec3A94;  // diamond-pau/ALMProxyFreezable.sol@a84fe96 (v1.12.0)
+    address internal constant SPUSDT_ALM_RATE_LIMITS     = 0x7F7E2286983994c4403Cf2B86758cE0e7bA666a8;  // spark-alm-controller/RateLimits.sol@984ec54 (v1.10.0)
 
     /******************************************************************************************************************/
     /*** Spark Vault V2 addresses                                                                                   ***/
