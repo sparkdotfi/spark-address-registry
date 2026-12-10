@@ -124,8 +124,7 @@ library XLayer {
     /*** Morpho Vault addresses                                                                                     ***/
     /******************************************************************************************************************/
 
-    address internal constant MORPHO_VAULT_V2_USDC  = 0xDb6C283f8026a2D1D69b90464011baFB0A1090F4;
-    address internal constant MORPHO_VAULT_V2_USDT0 = 0x30382798803c8911828c6c08d62b03267ED5Cfce;
+    address internal constant MORPHO_VAULT_V2_USDC = 0xDb6C283f8026a2D1D69b90464011baFB0A1090F4;
 
     /*******************************************************************************************************************
 
@@ -165,8 +164,7 @@ library XLayer {
     address internal constant MORPHO_SPUSDT_USDT0_ORACLE = 0x61F1730e7A432A3207B2f9CfBe93c9d04137946a;
     address internal constant MORPHO_XBTC_USDC_ORACLE    = 0x0ADB0ed5404025f4542ffB1c1Ef2693a27b727F6;
 
-    address internal constant MORPHO_VAULT_V2_USDC_ADAPTER  = 0x85FF182e263c1EbeE4dbd7FF021484fdf69fEAa1;
-    address internal constant MORPHO_VAULT_V2_USDT0_ADAPTER = 0x33aF3a1E36bf22a27A7DE3e813CbA32f365dc958;
+    address internal constant MORPHO_VAULT_V2_USDC_ADAPTER = 0x85FF182e263c1EbeE4dbd7FF021484fdf69fEAa1;
 
     address internal constant MORPHO_VAULT_V2_FACTORY             = 0x63D6eAc0d16D57dd131D9023ADb060277d3237d7;
     address internal constant MORPHO_MARKET_V1_ADAPTER_V2_FACTORY = 0xDD0FC0c74bd89A9C6623202473E75CbF472b33A4;
